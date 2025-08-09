@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LUX — Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <div class="logo">LUX</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="cart.html">Cart <span class="cart-badge cart-count-badge">0</span></a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="contact container">
+    <h2>Contact Us</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Your name" required />
+      <input type="email" placeholder="Your email" required />
+      <textarea placeholder="Message" rows="6" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</main>
+
+<footer><div class="container">© <strong>LUX</strong> — Premium Fragrances</div></footer>
+<script>
+  // simple form demo
+  document.addEventListener('DOMContentLoaded', ()=>{
+    const f = document.getElementById('contact-form');
+    f && f.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      alert('Thanks! This is a demo contact form. Connect to a backend to receive messages.');
+      f.reset();
+    });
+  });
+</script>
+<script src="script.js"></script>
+</body>
+</html>
